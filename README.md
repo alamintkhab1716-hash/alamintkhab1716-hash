@@ -1,25 +1,8 @@
 Profile Studio
 README.md builder
 
-Theme
 
 
-Your README is ready
-Grab the markdown, or start a fresh profile. Publishing it takes about 30 seconds.
-
-Download README.md
-Copy markdown
-Share
-Publish it to your profile
-Create a new public repo named exactly alamintkhab1716-hash (same as your username).
-Add the README.md file you just downloaded.
-Visit github.com/alamintkhab1716-hash — it shows on your profile.
-Keep editing
-Create another profile
-Preview
-Markdown
-Copy
-Download
 <p align="center">
   <a href="https://github.com/alamintkhab1716-hash">
     <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=2ea043&fontSize=54&height=90&width=570&text=Hello!%20I'm%20alam" alt="Hello! I&#39;m alam" />
